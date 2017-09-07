@@ -2,7 +2,7 @@
 
 ## Communication
 
-Make sure to have subscribed to the developer mailing list in order to contact all the other contributors (including official commiters) and discuss technical point.
+Make sure to have subscribed to the [developer mailing list](https://dev.eclipse.org/mailman/listinfo/gemoc-dev) in order to contact all the other contributors (including official commiters) and discuss technical points.
 
 ## Contributing code
 
