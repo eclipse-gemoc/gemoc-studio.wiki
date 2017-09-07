@@ -1,0 +1,1 @@
+Useful tip and tricks for contributors who are officially commiter in the projet.
