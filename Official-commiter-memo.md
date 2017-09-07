@@ -24,7 +24,7 @@ The CI can be used to get some validation if the contribution has been pushed in
 ### Integrating PR coming from forked repo
  in github ui , see the "command line instruction to check out and test the changes
 
-	exeample: in the following I consider a branch named `prepare_v2.4.0` on `dvojtise`'s repository
+example: in the following I consider a branch named `prepare_v2.4.0` on `dvojtise`'s repository
 
 **Step 1:** From your project repository, check out a new branch and test the changes.
 ```
@@ -35,10 +35,11 @@ git pull https://github.com/dvojtise/gemoc-studio.git prepare_v2.4.0
 ```
 git push -u origin dvojtise-prepare_v2.4.0
 ```
+**Step 2 :** Check locally of use CI result provided by Step 1 bis.
 
 optionnaly force a "scan Multibranch Pipeline Now" build on the CI https://ci.eclipse.org/gemoc/job/gemoc-studio/
 
-if some changes are done on the forked  repo, make them available to the CI using:
+*Note:* if some changes are done on the forked  repo, make them available to the CI using:
 ```
 git pull https://github.com/dvojtise/gemoc-studio.git prepare_v2.4.0
 ```
