@@ -1,0 +1,5 @@
+Welcome to the gemoc-studio wiki!
+
+This pages lists some useful informations for contributors.
+* Official commiter memo. Useful tip and tricks for contributors who are officially commiter in the projet.
+* External contributor memo. Useful tip and tricks for external contributors.
