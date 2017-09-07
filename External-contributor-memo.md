@@ -1,5 +1,11 @@
 # Useful tip and tricks for external contributors.
 
+## Submitting issue
+
+You can use the github issue trackers for submitting bug and feature request. Ideally, if you know that your issue is related to a specific component, open the issue directly in the repository containing the component (this will help to handle it more efficiently). If you don't know which repository, use the (tracker of gemoc-studio repository)[https://github.com/eclipse/gemoc-studio/issues].
+
+ TODO : list the repositories and an overview of their content.
+
 ## Communication
 
 Make sure to have subscribed to the [developer mailing list](https://dev.eclipse.org/mailman/listinfo/gemoc-dev) in order to contact all the other contributors (including official commiters) and discuss technical points.
