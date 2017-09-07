@@ -1,1 +1,50 @@
 Useful tip and tricks for contributors who are officially commiter in the projet.
+
+## Communication
+
+Make sure to have subscribed to the [developer mailing list](https://dev.eclipse.org/mailman/listinfo/gemoc-dev) in order to contact all the other contributors (including official commiters) and discuss technical points.
+
+## Contributing code
+
+* Create a branch for each or your main contributions (this will allow to test it in the CI 
+* Make sure that every commit you propose has the `Signed-off-by` information in the comment
+  
+   This can be enforced automatically in eclipse by setting the preferences (in  Team>Git>Committing tick the "insert Signed-off-by" check box).
+
+* Open a Pull Request for your contribution. (This will allow to discuss and validate the contribution)
+* Once the PR has been accepted, consider removing the branch.
+
+## Integrating contributor code
+
+### Integrating PR coming from other official commiters (ie. a branch in the official repo)
+If possible, you are not supposed to accept you own pull request if it hasn't been approved. 
+
+The CI can be used to get some validation if the contribution has been pushed in a dedicated branch. so other official commiter's contributions should have a dedicated branch.
+
+### Integrating PR coming from forked repo
+ in github ui , see the "command line instruction to check out and test the changes
+
+	exeample: in the following I consider a branch named `prepare_v2.4.0` on `dvojtise`'s repository
+
+**Step 1:** From your project repository, check out a new branch and test the changes.
+```
+git checkout -b dvojtise-prepare_v2.4.0 master
+git pull https://github.com/dvojtise/gemoc-studio.git prepare_v2.4.0
+```
+**Step 1 bis (optionnal):** this can also be tested on the eclipse CI by pushing this to a new branch on eclipse repository
+```
+git push -u origin dvojtise-prepare_v2.4.0
+```
+
+optionnaly force a "scan Multibranch Pipeline Now" build on the CI https://ci.eclipse.org/gemoc/job/gemoc-studio/
+
+if some changes are done on the forked  repo, make them available to the CI using:
+```
+git pull https://github.com/dvojtise/gemoc-studio.git prepare_v2.4.0
+```
+
+Once PR has been merged in master, then remove the temp branch (ie. dvojtise-prepare_v2.4.0 in this example)
+
+
+
+   
