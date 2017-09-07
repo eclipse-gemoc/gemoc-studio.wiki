@@ -21,11 +21,11 @@ Make sure to have subscribed to the developer mailing list in order to contact a
 
    ex: 
 ```
-dvojtise@xb982:~/git/dvojtise/gemoc-studio$ git remote -v
+dvojtise@ubuntu:~/git/dvojtise/gemoc-studio$ git remote -v
 origin	git@github.com:dvojtise/gemoc-studio.git (fetch)
 origin	git@github.com:dvojtise/gemoc-studio.git (push)
-dvojtise@xb982:~/git/dvojtise/gemoc-studio$ git remote add eclipse_upstream git@github.com:eclipse/gemoc-studio.git
-dvojtise@xb982:~/git/dvojtise/gemoc-studio$ git remote -v
+dvojtise@ubuntu:~/git/dvojtise/gemoc-studio$ git remote add eclipse_upstream git@github.com:eclipse/gemoc-studio.git
+dvojtise@ubuntu:~/git/dvojtise/gemoc-studio$ git remote -v
 eclipse_upstream	git@github.com:eclipse/gemoc-studio.git (fetch)
 eclipse_upstream	git@github.com:eclipse/gemoc-studio.git (push)
 origin	git@github.com:dvojtise/gemoc-studio.git (fetch)
