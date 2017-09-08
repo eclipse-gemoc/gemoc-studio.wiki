@@ -12,6 +12,7 @@ Make sure to have subscribed to the [developer mailing list](https://dev.eclipse
    This can be enforced automatically in eclipse by setting the preferences (in  Team>Git>Committing tick the "insert Signed-off-by" check box).
 
 * Open a Pull Request for your contribution. (This will allow to discuss and validate the contribution)
+   (ideally, add a comment in the PR linking to the CI job that was created for this branch)
 * Once the PR has been accepted, consider removing the branch.
 
 ## Integrating contributor code
@@ -22,20 +23,25 @@ If possible, you are not supposed to accept you own pull request if it hasn't be
 The CI can be used to get some validation if the contribution has been pushed in a dedicated branch. so other official commiter's contributions should have a dedicated branch.
 
 ### Integrating PR coming from forked repo
- in github ui , see the "command line instruction to check out and test the changes
-
 example: in the following I consider a branch named `prepare_v2.4.0` on `dvojtise`'s repository
 
-**Step 1:** From your project repository, check out a new branch and test the changes.
+* In github UI , see the "command line instruction to check out and test the changes"
+
+* **Step 1:** From your project repository, check out a new branch and test the changes.
 ```
 git checkout -b dvojtise-prepare_v2.4.0 master
 git pull https://github.com/dvojtise/gemoc-studio.git prepare_v2.4.0
 ```
-**Step 1 bis (optionnal):** this can also be tested on the eclipse CI by pushing this to a new branch on eclipse repository
+* **Step 2 :** Check locally by merging of rebasing the changes
+ Merge the changes from master in the test branch
+```
+git merge --no-ff master
+```
+* **Step 2 bis (optionnal):** this can also be tested on the eclipse CI by pushing this to a new branch on eclipse repository
 ```
 git push -u origin dvojtise-prepare_v2.4.0
 ```
-**Step 2 :** Check locally of use CI result provided by Step 1 bis.
+   (ideally, add a comment in the PR linking to the CI job that was created for this branch)
 
 optionnaly force a "scan Multibranch Pipeline Now" build on the CI https://ci.eclipse.org/gemoc/job/gemoc-studio/
 
@@ -43,8 +49,8 @@ optionnaly force a "scan Multibranch Pipeline Now" build on the CI https://ci.ec
 ```
 git pull https://github.com/dvojtise/gemoc-studio.git prepare_v2.4.0
 ```
-
-Once PR has been merged in master, then remove the temp branch (ie. dvojtise-prepare_v2.4.0 in this example)
+* Once verified and approved, use github UI (or command line instruction) to accept the change (either merge, rebase or squash depending on the history you want to provide)
+* Once PR has been merged in master, then remove the temp branch created in Step 2 bis in github (ie. dvojtise-prepare_v2.4.0 in this example)
 
 
 
