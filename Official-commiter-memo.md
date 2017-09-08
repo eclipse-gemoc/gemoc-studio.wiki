@@ -2,7 +2,7 @@ Useful tip and tricks for contributors who are officially commiter in the projet
 
 ## Communication
 
-Make sure to have subscribed to the [developer mailing list](https://dev.eclipse.org/mailman/listinfo/gemoc-dev) in order to contact all the other contributors (including official commiters) and discuss technical points.
+Make sure to have subscribed to the [developer mailing list](https://dev.eclipse.org/mailman/listinfo/gemoc-dev) ( gemoc-dev@eclipse.org) in order to contact all the other contributors (including official commiters) and discuss technical points.
 
 ## Contributing code
 
