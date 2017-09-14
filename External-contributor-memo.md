@@ -12,7 +12,7 @@ Make sure to have subscribed to the [developer mailing list](https://dev.eclipse
 
 ## Contributing code
 
-* Fork the required repositories
+* Fork the required repositories (you can fork in you own repositories or you may consider sharing your work and use the repositories of the GEMOC initiative (see https://github.com/gemoc/gemoc-studio-jenkins)
 * Make sure to have an Eclipse account and accepted the *Eclipse contributor agreement* in your profile.
 * Prepare your contribution (ideally in separate branches if you plan to propose several contributions)
 * Make sure that every commit you propose has the `Signed-off-by` information in the comment
