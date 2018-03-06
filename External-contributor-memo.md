@@ -25,17 +25,17 @@ Make sure to have subscribed to the [developer mailing list](https://dev.eclipse
 
    I prefer using "eclipse_upstream" in order to clarify the remotes.
 
-   ex: 
+   ex for gemoc-studio (adapt for other repositories): 
 ```
-dvojtise@ubuntu:~/git/dvojtise/gemoc-studio$ git remote -v
-origin	git@github.com:dvojtise/gemoc-studio.git (fetch)
-origin	git@github.com:dvojtise/gemoc-studio.git (push)
-dvojtise@ubuntu:~/git/dvojtise/gemoc-studio$ git remote add eclipse_upstream git@github.com:eclipse/gemoc-studio.git
-dvojtise@ubuntu:~/git/dvojtise/gemoc-studio$ git remote -v
+YOURLOGIN@ubuntu:~/git/YOURLOGIN/gemoc-studio$ git remote -v
+origin	git@github.com:YOURLOGIN/gemoc-studio.git (fetch)
+origin	git@github.com:YOURLOGIN/gemoc-studio.git (push)
+YOURLOGIN@ubuntu:~/git/YOURLOGIN/gemoc-studio$ git remote add eclipse_upstream git@github.com:eclipse/gemoc-studio.git
+YOURLOGIN@ubuntu:~/git/YOURLOGIN/gemoc-studio$ git remote -v
 eclipse_upstream	git@github.com:eclipse/gemoc-studio.git (fetch)
 eclipse_upstream	git@github.com:eclipse/gemoc-studio.git (push)
-origin	git@github.com:dvojtise/gemoc-studio.git (fetch)
-origin	git@github.com:dvojtise/gemoc-studio.git (push)
+origin	git@github.com:YOURLOGIN/gemoc-studio.git (fetch)
+origin	git@github.com:YOURLOGIN/gemoc-studio.git (push)
 ```
 
 * Open a Pull Request for your contribution.
