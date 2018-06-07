@@ -85,8 +85,8 @@ cd ..
 ```
 * copy artefacts to download.eclipse.org
 ```
-sftp <eclipseid>@build.eclipse.org
-cp ...
+/// sftp <eclipseid>@build.eclipse.org
+scp -r dvojtisek@build.eclipse.org:downloads/gemoc/packages/nightly/ dvojtisek@build.eclipse.org:downloads/gemoc/packages/nightly/milestones/3.0.0-rc3
 ```
 * update gemoc.org web site
     * add new post in https://github.com/gemoc/gemoc.github.io/tree/gh-pages-edit/studio_releases/_posts
