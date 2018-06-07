@@ -78,4 +78,7 @@ cd ..
 sftp <eclipseid>@build.eclipse.org
 cp ...
 ```
+* update gemoc.org web site
+    * add new post in https://github.com/gemoc/gemoc.github.io/tree/gh-pages-edit/studio_releases/_posts
+    * add a new entry for archived documentation in https://github.com/gemoc/gemoc.github.io/blob/gh-pages-edit/studio_documentations.html
    
