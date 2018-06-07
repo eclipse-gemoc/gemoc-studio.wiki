@@ -52,6 +52,30 @@ git pull https://github.com/dvojtise/gemoc-studio.git prepare_v2.4.0
 * Once verified and approved, use github UI (or command line instruction) to accept the change (either merge, rebase or squash depending on the history you want to provide)
 * Once PR has been merged in master, then remove the temp branch created in Step 2 bis in github (ie. dvojtise-prepare_v2.4.0 in this example)
 
+## Create new release/milestone
 
-
+* Verify that the CI is building without error on master branch
+* tag and push tag for release/milestone each repository
+    * ex: 3.0.0-rc1
+* Use [gren](https://github.com/github-tools/github-release-notes) to create github release 
+```
+cd gemoc-studio
+gren release
+cd ../gemoc-studio-modeldebugging
+gren release
+cd ..
+```
+* update CHANGELOG.md at the root of each git repository (using gren).
+```
+cd gemoc-studio
+gren changelog --override
+cd ../gemoc-studio-modeldebugging
+gren changelog --override
+cd ..
+```
+* copy artefacts to download.eclipse.org
+```
+sftp <eclipseid>@build.eclipse.org
+cp ...
+```
    
