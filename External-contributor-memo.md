@@ -20,6 +20,7 @@ Make sure to have subscribed to the [developer mailing list](https://dev.eclipse
    This can be enforced automatically in eclipse by setting the preferences (in  Team>Git>Committing tick the "insert Signed-off-by" check box).
 * Configure your fork to keep synchronization in order to minimize conflicts
    https://help.github.com/articles/configuring-a-remote-for-a-fork/ and   https://help.github.com/articles/syncing-a-fork/
+** For those who work via the [GEMOC initiative forks](https://github.com/gemoc) a jenkins job has been set up on  [Inria CI](https://ci.inria.fr/gemoc/job/sync_forked_repositories/) to synchronize it every hour using the following [script](https://github.com/gemoc/gemoc-studio-jenkins/blob/master/scripts/sync_git_masters.sh).
 
    :warning: I advice you to not use "upstream" as name for your remote, because it may lead to confusion in Eclipse user interface where the upstream keyword is also used in the popup menu of local branches in order pull/fetch from the main remote.
 
