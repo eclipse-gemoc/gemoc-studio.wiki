@@ -1,6 +1,7 @@
-Welcome to the gemoc-studio wiki!
-
 This pages lists some useful informations for contributors.
+
+GEMOC project welcomes contributors input. If you wish to contribute to the project you may find some useful information on these pages. Additionally, have a look at the [Developer resources](https://projects.eclipse.org/projects/modeling.gemoc/developer) page and the [Developer guide section](http://download.eclipse.org/gemoc/docs/nightly/_developer_guide.html) of the documentation.
+
 
 # Command memo
 
