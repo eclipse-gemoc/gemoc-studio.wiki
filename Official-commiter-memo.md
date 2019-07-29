@@ -83,7 +83,7 @@ git tag -f -a 3.0.0-rc3 -m "milestone 3.0.0-rc3"
 git push -f --tags
 cd ..
 ```
-* copy artefacts to download.eclipse.org: use job https://ci.eclipse.org/gemoc/job/deploy_latest_as_milestone/ (and adapt if required)
+* copy artefacts to download.eclipse.org: use job https://ci.eclipse.org/gemoc/job/deploy_latest_as_release/ (and adapt if required)
 
 * update gemoc.org web site
     * add new post in https://github.com/gemoc/gemoc.github.io/tree/gh-pages-edit/studio_releases/_posts
