@@ -84,8 +84,10 @@ git push -f --tags
 cd ..
 ```
 * copy artefacts to download.eclipse.org: use job https://ci.eclipse.org/gemoc/job/deploy_latest_as_release/ (and adapt if required)
+* create a copy on archive.eclipse.org (useful in order to get permanent links to internal content) (use job: https://ci.eclipse.org/gemoc/job/copy-from-download-to-archive/)
 
 * update gemoc.org web site
     * add new post in https://github.com/gemoc/gemoc.github.io/tree/gh-pages-edit/studio_releases/_posts
     * add a new entry for archived documentation in https://github.com/gemoc/gemoc.github.io/blob/gh-pages-edit/studio_documentations.html
+* optionally, move older releases/milestones to archive.eclipse.org and create a redirection index on old location. (use jobs: https://ci.eclipse.org/gemoc/job/delete_deployed_milestone_or_release/ , https://ci.eclipse.org/gemoc/job/move_from_download_to_archive/ and https://ci.eclipse.org/gemoc/job/create_redirection_index/ as required)
    
