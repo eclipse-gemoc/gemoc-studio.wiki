@@ -68,6 +68,10 @@ cd ..
 ```
 (the option --tags allow to ignore intermediate tags)
 (the option -P is for prerelease)
+ex: for a release
+```
+gren release --override --tags=3.2.0..3.1.0
+``` 
 
 * update CHANGELOG.md at the root of each git repository (using gren). and add it to the tag
 ```
