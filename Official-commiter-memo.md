@@ -56,9 +56,10 @@ git pull https://github.com/dvojtise/gemoc-studio.git prepare_v2.4.0
 
 * Verify that the CI is building without error on master branch
 * tag and push tag for release/milestone each repository
-    * ex: 3.0.0-rc1
+    * ex: 3.0.0-rc3
 * Use [gren](https://github.com/github-tools/github-release-notes) to create github prerelease 
 ```
+export GREN_GITHUB_TOKEN=your_token_here
 cd gemoc-studio
 gren release -P --tags=3.0.0-rc3..3.0.0-rc2
 cd ../gemoc-studio-modeldebugging
@@ -66,6 +67,7 @@ gren release -P --tags=3.0.0-rc3..3.0.0-rc2
 cd ..
 ```
 (the option --tags allow to ignore intermediate tags)
+(the option -P is for prerelease)
 
 * update CHANGELOG.md at the root of each git repository (using gren). and add it to the tag
 ```
